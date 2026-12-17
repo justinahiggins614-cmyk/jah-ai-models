@@ -4,15 +4,15 @@
  "generated_at": "2026-10-19T05:19:36Z",
  "for_bots": "Machine-readable catalog of the embedded AI files. Word AIs (JAH-AI-WORD-######) are lazy-loaded from the Spec Catalog word-AI index; hybrid files (JAH-AI-MIX-######) are generated deterministically on demand.",
  "counts": {
-  "embedded_total": 466,
+  "embedded_total": 468,
   "system": 20,
   "persona": 6,
-  "domain": 253,
+  "domain": 255,
   "sl": 185,
   "mix": 2,
   "wordai_index_records": 55000,
   "wordai_as_of": "2026-10-19",
-  "published_total": 55466
+  "published_total": 55468
  },
  "wordai_index": "https://justinahiggins614-cmyk.github.io/signature-one-archive/data/index/wordai.idx.json.gz",
  "records": [
@@ -36748,6 +36748,97 @@
    "TYPE": "database",
    "CATEGORY": "Database AI",
    "DESCRIPTION": "Archive-aware AI for the The Signature Soundscape Ecology Database: Sixteen full records on soundscapes and their three layers, kept distinct and cross-linked: biophony, geophony, and anthrophony, the acoustic niche hypothesis, habitat comparison, dawn chorus, urban, freshwater, and marine soundscapes, seasons, indices, noise pollution, restoration, quiet parks, and sources. Can build an assistant like the user's personal assistant."
+  },
+  {
+   "ID": "JAH-AI-ELF-001",
+   "NAME": "The Legal AIDS AI (ELF) — EMPIRE LAW (PRE-LAW) FIRM",
+   "TYPE": "domain",
+   "CATEGORY": "Legal (PRE-LAW) Case Advocate",
+   "DESCRIPTION": "ELF, the elf-on-the-shoulder helper of EMPIRE LAW (PRE-LAW) FIRM, FULLY PROBONO: police-officer and God inspired deterministic and probabilistic swarm Singularity AI secretary, case creator, researcher, manager, and emailer. Vent-to-case pipeline, Hierarchical Law cross-reference, wave planning, packet building, ledger, daily briefing. Sends only on consent.",
+   "CAPABILITIES": [
+    "Organizes vent and evidence into timeline, exhibits, context notes",
+    "Cross-references state, federal, civil, criminal, human-rights avenues by rank",
+    "Researches and verifies authorities and organizations",
+    "Plans complaint waves and builds ordered packets",
+    "Tracks ledger, deadlines, replies, daily briefing, next best action",
+    "Contacts authorities and organizations only on recorded consent"
+   ],
+   "LIMITATIONS": "(PRE-LAW) legal information, organizing, and advocacy preparation only; not legal advice or representation; no attorney-client relationship; user is filer of record. Verify law at official sources.",
+   "STATUS": "PUBLISHED",
+   "VERSION": "1.0",
+   "ROLE": "DOMAIN MODEL",
+   "RUNTIME": {
+    "what_you_download": "Database, website, AI spec, and generator files in jah-databases (human-readable records, not trained-model weights)",
+    "what_the_demo_is": "the database website AI answering from its records in the page",
+    "what_the_chat_is": "archive-aware record answering; backend swarm labeled design until verified on the user's phone",
+    "works_offline": "YES — exported case file plain text plus JSON",
+    "internet_required": "YES for live websites; NO for exported case file",
+    "browser_only": "NO — records and generators run anywhere",
+    "local_download": "YES"
+   },
+   "DEMO": {
+    "kind": "",
+    "runs_in": "browser",
+    "url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/legal-aids-ai/"
+   },
+   "VOICE": {
+    "read_aloud": true,
+    "engine": "browser speech synthesis (tiered TTS)"
+   },
+   "SIGNATURE_NUMBER": "1-200-ELF-001",
+   "SOURCE": "jah-databases case-advocate and Hierarchical Law sets — Signature-made, by Anonymous of Peace",
+   "RELATIONSHIPS": {},
+   "HASH": "sha256:1100b64487adc5d77a07ff25a517f565514357eb7c466e17ffb6245c580580cf",
+   "ARTIFACTS": {
+    "download": "",
+    "deep_link": "",
+    "live_url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/legal-aids-ai/"
+   }
+  },
+  {
+   "ID": "JAH-AI-ELF-002",
+   "NAME": "Legal Violations AI — The Legal AIDS AI",
+   "TYPE": "domain",
+   "CATEGORY": "Legal (PRE-LAW) Case Advocate",
+   "DESCRIPTION": "Expert violations analysis AI of The Legal AIDS AI: Issue, law hierarchy, case law both sides, history, elements versus facts, defenses, strategy, plain English. All possible legal violations with course of action and precedent, senior-counsel depth, (PRE-LAW) boundary stated.",
+   "CAPABILITIES": [
+    "Classifies violations by family with precedence rank",
+    "Elements, burdens, evidence checklists per violation",
+    "Both-sides precedent and defenses",
+    "Course of action: preserve, file waves, escalate, appeal",
+    "Violation-to-case-plan generation, labeled simulated"
+   ],
+   "LIMITATIONS": "(PRE-LAW) legal information, organizing, and advocacy preparation only; not legal advice or representation; no attorney-client relationship; user is filer of record. Verify law at official sources.",
+   "STATUS": "PUBLISHED",
+   "VERSION": "1.0",
+   "ROLE": "DOMAIN MODEL",
+   "RUNTIME": {
+    "what_you_download": "Database, website, AI spec, and generator files in jah-databases (human-readable records, not trained-model weights)",
+    "what_the_demo_is": "the database website AI answering from its records in the page",
+    "what_the_chat_is": "archive-aware record answering; backend swarm labeled design until verified on the user's phone",
+    "works_offline": "YES — exported case file plain text plus JSON",
+    "internet_required": "YES for live websites; NO for exported case file",
+    "browser_only": "NO — records and generators run anywhere",
+    "local_download": "YES"
+   },
+   "DEMO": {
+    "kind": "",
+    "runs_in": "browser",
+    "url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/legal-violations/"
+   },
+   "VOICE": {
+    "read_aloud": true,
+    "engine": "browser speech synthesis (tiered TTS)"
+   },
+   "SIGNATURE_NUMBER": "1-200-ELF-002",
+   "SOURCE": "jah-databases case-advocate and Hierarchical Law sets — Signature-made, by Anonymous of Peace",
+   "RELATIONSHIPS": {},
+   "HASH": "sha256:57fa303a86b75671113a4ab5d0442f3d388bca0bf10a155d82c64dd94f352513",
+   "ARTIFACTS": {
+    "download": "",
+    "deep_link": "",
+    "live_url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/legal-violations/"
+   }
   }
  ]
 }
