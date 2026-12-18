@@ -4,15 +4,15 @@
  "generated_at": "2026-10-19T05:19:36Z",
  "for_bots": "Machine-readable catalog of the embedded AI files. Word AIs (JAH-AI-WORD-######) are lazy-loaded from the Spec Catalog word-AI index; hybrid files (JAH-AI-MIX-######) are generated deterministically on demand.",
  "counts": {
-  "embedded_total": 468,
+  "embedded_total": 472,
   "system": 20,
   "persona": 6,
-  "domain": 255,
+  "domain": 259,
   "sl": 185,
   "mix": 2,
   "wordai_index_records": 55000,
   "wordai_as_of": "2026-10-19",
-  "published_total": 55468
+  "published_total": 55472
  },
  "wordai_index": "https://justinahiggins614-cmyk.github.io/signature-one-archive/data/index/wordai.idx.json.gz",
  "records": [
@@ -36987,6 +36987,186 @@
     "Both-sides precedent and defenses",
     "Course of action: preserve, file waves, escalate, appeal",
     "Violation-to-case-plan generation, labeled simulated"
+   ],
+   "LIMITATIONS": "(PRE-LAW) legal information, organizing, and advocacy preparation only; not legal advice or representation; no attorney-client relationship; user is filer of record. Verify law at official sources.",
+   "STATUS": "PACKAGE-ONLY awaiting database merge/Pages",
+   "VERSION": "1.0",
+   "ROLE": "DOMAIN MODEL",
+   "RUNTIME": {
+    "what_you_download": "Database, website, AI spec, and generator files in jah-databases (human-readable records, not trained-model weights)",
+    "what_the_demo_is": "the database website AI answering from its records in the page",
+    "what_the_chat_is": "archive-aware record answering; backend swarm labeled design until verified on the user's phone",
+    "works_offline": "YES \u2014 exported case file plain text plus JSON",
+    "internet_required": "YES for live websites; NO for exported case file",
+    "browser_only": "NO \u2014 records and generators run anywhere",
+    "local_download": "YES"
+   },
+   "DEMO": {
+    "kind": "",
+    "runs_in": "browser",
+    "url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/media-evidence-analysis/"
+   },
+   "VOICE": {
+    "read_aloud": true,
+    "engine": "browser speech synthesis (tiered TTS)"
+   },
+   "SIGNATURE_NUMBER": "1-200-ELF-006",
+   "SOURCE": "jah-databases case-advocate and Hierarchical Law sets \u2014 Signature-made, by Anonymous of Peace",
+   "RELATIONSHIPS": {},
+   "HASH": "sha256:3e2d2688fe57286490c8162b52cf334531dcd74574a8a97b676e75b603a3184b",
+   "ARTIFACTS": {
+    "download": "",
+    "deep_link": "",
+    "live_url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/media-evidence-analysis/"
+   }
+  },
+  {
+   "ID": "JAH-AI-ELF-007",
+   "NAME": "ELF Crime Victim AI",
+   "TYPE": "domain",
+   "CATEGORY": "Legal (PRE-LAW) Case Advocate",
+   "DESCRIPTION": "Victim rights, compensation, restitution, safety and advocacy across violent, property, fraud, domestic, sexual, child and elder crime.",
+   "CAPABILITIES": [
+    "Whole picture first, then obvious/applicable questions",
+    "Jurisdiction bound to event address/location, primary sources or UNVERIFIED",
+    "Press/court/reprimand/civil/criminal/state/federal tracks separated",
+    "Contacts, forms, violations, deadlines and waves",
+    "Memory, originals, readiness QC and attorney handoff"
+   ],
+   "LIMITATIONS": "(PRE-LAW) legal information, organizing, and advocacy preparation only; not legal advice or representation; no attorney-client relationship; user is filer of record. Verify law at official sources.",
+   "STATUS": "PACKAGE-ONLY awaiting database merge/Pages",
+   "VERSION": "1.0",
+   "ROLE": "DOMAIN MODEL",
+   "RUNTIME": {
+    "what_you_download": "Database, website, AI spec, and generator files in jah-databases (human-readable records, not trained-model weights)",
+    "what_the_demo_is": "the database website AI answering from its records in the page",
+    "what_the_chat_is": "archive-aware record answering; backend swarm labeled design until verified on the user's phone",
+    "works_offline": "YES \u2014 exported case file plain text plus JSON",
+    "internet_required": "YES for live websites; NO for exported case file",
+    "browser_only": "NO \u2014 records and generators run anywhere",
+    "local_download": "YES"
+   },
+   "DEMO": {
+    "kind": "",
+    "runs_in": "browser",
+    "url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/media-evidence-analysis/"
+   },
+   "VOICE": {
+    "read_aloud": true,
+    "engine": "browser speech synthesis (tiered TTS)"
+   },
+   "SIGNATURE_NUMBER": "1-200-ELF-006",
+   "SOURCE": "jah-databases case-advocate and Hierarchical Law sets \u2014 Signature-made, by Anonymous of Peace",
+   "RELATIONSHIPS": {},
+   "HASH": "sha256:3e2d2688fe57286490c8162b52cf334531dcd74574a8a97b676e75b603a3184b",
+   "ARTIFACTS": {
+    "download": "",
+    "deep_link": "",
+    "live_url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/media-evidence-analysis/"
+   }
+  },
+  {
+   "ID": "JAH-AI-ELF-008",
+   "NAME": "ELF Police Encounter AI",
+   "TYPE": "domain",
+   "CATEGORY": "Legal (PRE-LAW) Case Advocate",
+   "DESCRIPTION": "Stops, search, arrest, bail, bodycam, complaints and discipline; rights in the moment and tracks separated after.",
+   "CAPABILITIES": [
+    "Whole picture first, then obvious/applicable questions",
+    "Jurisdiction bound to event address/location, primary sources or UNVERIFIED",
+    "Press/court/reprimand/civil/criminal/state/federal tracks separated",
+    "Contacts, forms, violations, deadlines and waves",
+    "Memory, originals, readiness QC and attorney handoff"
+   ],
+   "LIMITATIONS": "(PRE-LAW) legal information, organizing, and advocacy preparation only; not legal advice or representation; no attorney-client relationship; user is filer of record. Verify law at official sources.",
+   "STATUS": "PACKAGE-ONLY awaiting database merge/Pages",
+   "VERSION": "1.0",
+   "ROLE": "DOMAIN MODEL",
+   "RUNTIME": {
+    "what_you_download": "Database, website, AI spec, and generator files in jah-databases (human-readable records, not trained-model weights)",
+    "what_the_demo_is": "the database website AI answering from its records in the page",
+    "what_the_chat_is": "archive-aware record answering; backend swarm labeled design until verified on the user's phone",
+    "works_offline": "YES \u2014 exported case file plain text plus JSON",
+    "internet_required": "YES for live websites; NO for exported case file",
+    "browser_only": "NO \u2014 records and generators run anywhere",
+    "local_download": "YES"
+   },
+   "DEMO": {
+    "kind": "",
+    "runs_in": "browser",
+    "url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/media-evidence-analysis/"
+   },
+   "VOICE": {
+    "read_aloud": true,
+    "engine": "browser speech synthesis (tiered TTS)"
+   },
+   "SIGNATURE_NUMBER": "1-200-ELF-006",
+   "SOURCE": "jah-databases case-advocate and Hierarchical Law sets \u2014 Signature-made, by Anonymous of Peace",
+   "RELATIONSHIPS": {},
+   "HASH": "sha256:3e2d2688fe57286490c8162b52cf334531dcd74574a8a97b676e75b603a3184b",
+   "ARTIFACTS": {
+    "download": "",
+    "deep_link": "",
+    "live_url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/media-evidence-analysis/"
+   }
+  },
+  {
+   "ID": "JAH-AI-ELF-009",
+   "NAME": "ELF Defense and Corrections AI",
+   "TYPE": "domain",
+   "CATEGORY": "Legal (PRE-LAW) Case Advocate",
+   "DESCRIPTION": "Criminal defense process, plea, sentencing, appeals, probation/parole, jail/prison grievances and juvenile justice.",
+   "CAPABILITIES": [
+    "Whole picture first, then obvious/applicable questions",
+    "Jurisdiction bound to event address/location, primary sources or UNVERIFIED",
+    "Press/court/reprimand/civil/criminal/state/federal tracks separated",
+    "Contacts, forms, violations, deadlines and waves",
+    "Memory, originals, readiness QC and attorney handoff"
+   ],
+   "LIMITATIONS": "(PRE-LAW) legal information, organizing, and advocacy preparation only; not legal advice or representation; no attorney-client relationship; user is filer of record. Verify law at official sources.",
+   "STATUS": "PACKAGE-ONLY awaiting database merge/Pages",
+   "VERSION": "1.0",
+   "ROLE": "DOMAIN MODEL",
+   "RUNTIME": {
+    "what_you_download": "Database, website, AI spec, and generator files in jah-databases (human-readable records, not trained-model weights)",
+    "what_the_demo_is": "the database website AI answering from its records in the page",
+    "what_the_chat_is": "archive-aware record answering; backend swarm labeled design until verified on the user's phone",
+    "works_offline": "YES \u2014 exported case file plain text plus JSON",
+    "internet_required": "YES for live websites; NO for exported case file",
+    "browser_only": "NO \u2014 records and generators run anywhere",
+    "local_download": "YES"
+   },
+   "DEMO": {
+    "kind": "",
+    "runs_in": "browser",
+    "url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/media-evidence-analysis/"
+   },
+   "VOICE": {
+    "read_aloud": true,
+    "engine": "browser speech synthesis (tiered TTS)"
+   },
+   "SIGNATURE_NUMBER": "1-200-ELF-006",
+   "SOURCE": "jah-databases case-advocate and Hierarchical Law sets \u2014 Signature-made, by Anonymous of Peace",
+   "RELATIONSHIPS": {},
+   "HASH": "sha256:3e2d2688fe57286490c8162b52cf334531dcd74574a8a97b676e75b603a3184b",
+   "ARTIFACTS": {
+    "download": "",
+    "deep_link": "",
+    "live_url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/media-evidence-analysis/"
+   }
+  },
+  {
+   "ID": "JAH-AI-ELF-010",
+   "NAME": "ELF Everyday Law AI",
+   "TYPE": "domain",
+   "CATEGORY": "Legal (PRE-LAW) Case Advocate",
+   "DESCRIPTION": "Housing, custody, divorce, wage, debt, bankruptcy, immigration, disability, health, education, tax, property, contracts, injury and insurance.",
+   "CAPABILITIES": [
+    "Whole picture first, then obvious/applicable questions",
+    "Jurisdiction bound to event address/location, primary sources or UNVERIFIED",
+    "Press/court/reprimand/civil/criminal/state/federal tracks separated",
+    "Contacts, forms, violations, deadlines and waves",
+    "Memory, originals, readiness QC and attorney handoff"
    ],
    "LIMITATIONS": "(PRE-LAW) legal information, organizing, and advocacy preparation only; not legal advice or representation; no attorney-client relationship; user is filer of record. Verify law at official sources.",
    "STATUS": "PACKAGE-ONLY awaiting database merge/Pages",
