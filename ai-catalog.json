@@ -4,15 +4,15 @@
  "generated_at": "2026-10-19T05:19:36Z",
  "for_bots": "Machine-readable catalog of the embedded AI files. Word AIs (JAH-AI-WORD-######) are lazy-loaded from the Spec Catalog word-AI index; hybrid files (JAH-AI-MIX-######) are generated deterministically on demand.",
  "counts": {
-  "embedded_total": 472,
+  "embedded_total": 473,
   "system": 20,
   "persona": 6,
-  "domain": 259,
+  "domain": 260,
   "sl": 185,
   "mix": 2,
   "wordai_index_records": 55000,
   "wordai_as_of": "2026-10-19",
-  "published_total": 55472
+  "published_total": 55473
  },
  "wordai_index": "https://justinahiggins614-cmyk.github.io/signature-one-archive/data/index/wordai.idx.json.gz",
  "records": [
@@ -37194,6 +37194,51 @@
    "SOURCE": "jah-databases case-advocate and Hierarchical Law sets \u2014 Signature-made, by Anonymous of Peace",
    "RELATIONSHIPS": {},
    "HASH": "sha256:3e2d2688fe57286490c8162b52cf334531dcd74574a8a97b676e75b603a3184b",
+   "ARTIFACTS": {
+    "download": "",
+    "deep_link": "",
+    "live_url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/media-evidence-analysis/"
+   }
+  },
+  {
+   "ID": "JAH-AI-ELF-011",
+   "NAME": "ELF Simulation Cases AI",
+   "TYPE": "domain",
+   "CATEGORY": "Legal (PRE-LAW) Case Advocate",
+   "DESCRIPTION": "Fictional simulation cases across crimes, police and law; ELF checks a real case against simulations and copy-pastes applicable fully formed answers with user facts replacing every [BRACKET]. Fictional facts never copied as user facts.",
+   "CAPABILITIES": [
+    "Simulation matching by subject, jurisdiction and track",
+    "Fully formed answers, documents, questions, violations, contacts and waves",
+    "Adaptation with verified user facts only, simulation labeled",
+    "Press/court/reprimand/civil/criminal/state/federal tracks separated",
+    "UNVERIFIED until primary-source checked"
+   ],
+   "LIMITATIONS": "(PRE-LAW) legal information, organizing, and advocacy preparation only; not legal advice or representation; no attorney-client relationship; user is filer of record. Verify law at official sources.",
+   "STATUS": "PACKAGE-ONLY awaiting database merge/Pages",
+   "VERSION": "1.0",
+   "ROLE": "DOMAIN MODEL",
+   "RUNTIME": {
+    "what_you_download": "Database, website, AI spec, and generator files in jah-databases (human-readable records, not trained-model weights)",
+    "what_the_demo_is": "the database website AI answering from its records in the page",
+    "what_the_chat_is": "archive-aware record answering; backend swarm labeled design until verified on the user's phone",
+    "works_offline": "YES \u2014 exported case file plain text plus JSON",
+    "internet_required": "YES for live websites; NO for exported case file",
+    "browser_only": "NO \u2014 records and generators run anywhere",
+    "local_download": "YES"
+   },
+   "DEMO": {
+    "kind": "",
+    "runs_in": "browser",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/"
+   },
+   "VOICE": {
+    "read_aloud": true,
+    "engine": "browser speech synthesis (tiered TTS)"
+   },
+   "SIGNATURE_NUMBER": "1-200-ELF-011",
+   "SOURCE": "jah-databases ELF simulation cases sets \u2014 Signature-made, by Anonymous of Peace",
+   "RELATIONSHIPS": {},
+   "HASH": "sha256:9b40dfcd6f44f793e8f9309370c242b74c9c54d90cfeda0207b8fc385c96e0bf",
    "ARTIFACTS": {
     "download": "",
     "deep_link": "",
