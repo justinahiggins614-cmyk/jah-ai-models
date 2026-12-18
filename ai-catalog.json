@@ -37289,6 +37289,96 @@
     "deep_link": "",
     "live_url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/media-evidence-analysis/"
    }
+  },
+  {
+   "ID": "JAH-AI-ELF-013",
+   "NAME": "ELF Complaint Routes AI",
+   "TYPE": "domain",
+   "CATEGORY": "Legal (PRE-LAW) Case Advocate",
+   "DESCRIPTION": "Complaint email/form/mail routes by location federal to town by subject, templates, inboxes verified or UNVERIFIED, escalation, receipts, follow-up.",
+   "CAPABILITIES": [
+    "Simulation matching by subject, jurisdiction and track",
+    "Fully formed answers, documents, questions, violations, contacts and waves",
+    "Adaptation with verified user facts only, simulation labeled",
+    "Press/court/reprimand/civil/criminal/state/federal tracks separated",
+    "UNVERIFIED until primary-source checked"
+   ],
+   "LIMITATIONS": "(PRE-LAW) legal information, organizing, and advocacy preparation only; not legal advice or representation; no attorney-client relationship; user is filer of record. Verify law at official sources.",
+   "STATUS": "PACKAGE-ONLY awaiting database merge/Pages",
+   "VERSION": "1.0",
+   "ROLE": "DOMAIN MODEL",
+   "RUNTIME": {
+    "what_you_download": "Database, website, AI spec, and generator files in jah-databases (human-readable records, not trained-model weights)",
+    "what_the_demo_is": "the database website AI answering from its records in the page",
+    "what_the_chat_is": "archive-aware record answering; backend swarm labeled design until verified on the user's phone",
+    "works_offline": "YES \u2014 exported case file plain text plus JSON",
+    "internet_required": "YES for live websites; NO for exported case file",
+    "browser_only": "NO \u2014 records and generators run anywhere",
+    "local_download": "YES"
+   },
+   "DEMO": {
+    "kind": "",
+    "runs_in": "browser",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/"
+   },
+   "VOICE": {
+    "read_aloud": true,
+    "engine": "browser speech synthesis (tiered TTS)"
+   },
+   "SIGNATURE_NUMBER": "1-200-ELF-013",
+   "SOURCE": "jah-databases ELF complaint routes / that-night sets \u2014 Signature-made, by Anonymous of Peace",
+   "RELATIONSHIPS": {},
+   "HASH": "sha256:444949780f93505fb299138ca9c3353e169c693087b34fbde4a223b458fd4ecc",
+   "ARTIFACTS": {
+    "download": "",
+    "deep_link": "",
+    "live_url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/complaint-email-routes-by-location/"
+   }
+  },
+  {
+   "ID": "JAH-AI-ELF-014",
+   "NAME": "ELF That Night Toolkit AI",
+   "TYPE": "domain",
+   "CATEGORY": "Legal (PRE-LAW) Case Advocate",
+   "DESCRIPTION": "Generalized that-night process any state/country/event: live words, badge ask, trespass proof, screenshots context, replies, retention clocks, oversight sequencing. Process only, no case details.",
+   "CAPABILITIES": [
+    "Simulation matching by subject, jurisdiction and track",
+    "Fully formed answers, documents, questions, violations, contacts and waves",
+    "Adaptation with verified user facts only, simulation labeled",
+    "Press/court/reprimand/civil/criminal/state/federal tracks separated",
+    "UNVERIFIED until primary-source checked"
+   ],
+   "LIMITATIONS": "(PRE-LAW) legal information, organizing, and advocacy preparation only; not legal advice or representation; no attorney-client relationship; user is filer of record. Verify law at official sources.",
+   "STATUS": "PACKAGE-ONLY awaiting database merge/Pages",
+   "VERSION": "1.0",
+   "ROLE": "DOMAIN MODEL",
+   "RUNTIME": {
+    "what_you_download": "Database, website, AI spec, and generator files in jah-databases (human-readable records, not trained-model weights)",
+    "what_the_demo_is": "the database website AI answering from its records in the page",
+    "what_the_chat_is": "archive-aware record answering; backend swarm labeled design until verified on the user's phone",
+    "works_offline": "YES \u2014 exported case file plain text plus JSON",
+    "internet_required": "YES for live websites; NO for exported case file",
+    "browser_only": "NO \u2014 records and generators run anywhere",
+    "local_download": "YES"
+   },
+   "DEMO": {
+    "kind": "",
+    "runs_in": "browser",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/"
+   },
+   "VOICE": {
+    "read_aloud": true,
+    "engine": "browser speech synthesis (tiered TTS)"
+   },
+   "SIGNATURE_NUMBER": "1-200-ELF-014",
+   "SOURCE": "jah-databases ELF complaint routes / that-night sets \u2014 Signature-made, by Anonymous of Peace",
+   "RELATIONSHIPS": {},
+   "HASH": "sha256:3c87ecdc5a61e8c0437ca4bbb77e7a911f985f3f730f9db69e3a155a2eeacfa4",
+   "ARTIFACTS": {
+    "download": "",
+    "deep_link": "",
+    "live_url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/live-encounter-words-scripts/"
+   }
   }
  ]
 }
